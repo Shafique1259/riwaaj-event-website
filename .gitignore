@@ -1,0 +1,17 @@
+# Private files
+.env
+.env.*
+!.env.example
+
+# Error logs
+error_log
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+# Private SMTP credentials
+config.php
